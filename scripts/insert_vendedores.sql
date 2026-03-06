@@ -1,0 +1,11 @@
+-- Inserindo dados na tabela vendedores
+INSERT INTO vendedores (vendedor_id, vendedor_nome) VALUES
+(1, 'Gael Monfils'),
+(2, 'Martina Hingis'),
+(3, 'Yannick Sinner'),
+(4, 'Patrick Mcenroe'),
+(5, 'Stefanos Tsitsipas'),
+(6, 'Alexander Zverev'),
+(7, 'Helena Demetieva'),
+(8, 'Simona Halep'),
+(9, 'Cori Gauff');

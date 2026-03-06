@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📊 Dashboard - Análise de Vendas Globais</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📊 Dashboard de Vendas Globais</h1>
+            <p>Análise interativa de dados de vendas, clientes e operações</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Pergunta 1 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>1️⃣ Top 10 Maiores Clientes</h2>
+                    <p>Quem são os 10 maiores clientes em termos de vendas ($)?</p>
+                </div>
+                <div class="card-body">
+                    <canvas id="chart1"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pergunta 2 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>2️⃣ Top 3 Países por Vendas</h2>
+                    <p>Quais os três maiores países em termos de vendas ($)?</p>
+                </div>
+                <div class="card-body">
+                    <canvas id="chart2"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pergunta 3 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>3️⃣ Categorias Mais Vendidas no Brasil</h2>
+                    <p>Quais as categorias que geram maior faturamento no Brasil?</p>
+                </div>
+                <div class="card-body">
+                    <canvas id="chart3"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pergunta 4 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>4️⃣ Despesas com Frete por Transportadora</h2>
+                    <p>Qual a despesa com frete envolvendo cada transportadora?</p>
+                </div>
+                <div class="card-body">
+                    <canvas id="chart4"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pergunta 5 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>5️⃣ Clientes de Calçados Masculinos na Alemanha</h2>
+                    <p>Principais clientes do segmento Men's Footwear na Alemanha</p>
+                </div>
+                <div class="card-body">
+                    <canvas id="chart5"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pergunta 6 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>6️⃣ Vendedores que Mais Dão Descontos nos EUA</h2>
+                    <p>Quais vendedores oferecem maiores descontos?</p>
+                </div>
+                <div class="card-body">
+                    <canvas id="chart6"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pergunta 7 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>7️⃣ Fornecedores com Maior Margem em Vestuário Feminino</h2>
+                    <p>Top fornecedores em margem de lucro no segmento Womens wear</p>
+                </div>
+                <div class="card-body chart7-body">
+                    <canvas id="chart7"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pergunta 8 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>8️⃣ Evolução de Vendas (2009-2012)</h2>
+                    <p>Vendas anuais ao longo do tempo</p>
+                </div>
+                <div class="card-body">
+                    <canvas id="chart8"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pergunta 9 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>9️⃣ Calçados Masculinos em 2013</h2>
+                    <p>Principais clientes e cidades (sem dados disponíveis)</p>
+                </div>
+                <div class="card-body">
+                    <div class="no-data">
+                        <p>⚠️ Não há registros para 2013 nesta categoria</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pergunta 10 -->
+        <section class="chart-section">
+            <div class="card">
+                <div class="card-header">
+                    <h2>🔟 Vendas na Europa por País</h2>
+                    <p>Distribuição de vendas entre países europeus</p>
+                </div>
+                <div class="card-body chart10-body">
+                    <canvas id="chart10"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Dashboard de Análise de Vendas Globais • 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
